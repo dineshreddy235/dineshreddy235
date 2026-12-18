@@ -3,6 +3,7 @@
 Generative AI Engineer at Mackenzie Mackay (Dec 2025–Present), previously Data Engineer there (Jan–Dec 2025). I build LLM/RAG systems over financial documents — SEC EDGAR ingestion, chunking, embeddings, ChromaDB retrieval and cited answers — on a Python/SQL data foundation.
 
 ## Featured Projects
+- [Enterprise Document RAG Assistant](https://github.com/dineshreddy235/genai-document-rag-assistant) — Citation-grounded document Q&A: chunking, TF-IDF embeddings, MMR retrieval, abstention on low evidence, evaluation harness (Recall@3/MRR/citation coverage 1.00 on sample corpus), CLI + API, 19 unit tests, zero dependencies.
 - [SEC EDGAR Extractor](https://github.com/dineshreddy235/sec-edgar-extractor) — SEC EDGAR financial data ingestion and extraction pipeline (Python), the data foundation for RAG over filings.
 - [AWS EC2 Email Control](https://github.com/dineshreddy235/aws-ec2-email-control) — AWS EC2 email notification and control automation.
 - [Office Equity Automation](https://github.com/dineshreddy235/office-equity-automation) — Microsoft Office equity reporting automation.
